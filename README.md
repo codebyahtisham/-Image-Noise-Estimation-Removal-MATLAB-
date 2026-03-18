@@ -120,23 +120,6 @@ The noise estimation pipeline **correctly identified all five noise types** acro
 - **Exponential noise:** Required a two-stage approach (Gaussian + Median) due to its heavy-tailed distribution
 - Higher noise levels (0.05) showed more visible residual artifacts compared to lower levels (0.01, 0.02), as expected
 
-## 👥 Team
-
-| Name | Student ID | Role |
-|------|-----------|------|
-| **Muhammad Yousaf** | NIM-BSEE-2021-30 | Developer & Report Author |
-| **Ahtisham Saleem** | NIM-BSEE-2021-19 | Developer & Report Author |
-
-## 🎓 Academic Information
-
-| Detail | Info |
-|--------|------|
-| **Course** | EE 449 (L) — Digital Image Processing (Lab) |
-| **Project Type** | Complex Engineering Problem (CEP) |
-| **Department** | Electrical Engineering |
-| **University** | Namal University, Mianwali |
-| **Instructor** | Zulaikha Kiran |
-| **Date** | January 2025 |
 
 ## 📬 Contact
 
