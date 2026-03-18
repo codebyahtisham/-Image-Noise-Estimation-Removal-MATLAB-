@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🖼️ Image Noise Estimation & Removal — MATLAB
+# 🖼️ Image Noise Estimation & Removal (MATLAB)
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2023a-orange?style=for-the-badge&logo=mathworks&logoColor=white)
 ![Course](https://img.shields.io/badge/Course-EE%20449(L)%20DIP%20Lab-blue?style=for-the-badge)
